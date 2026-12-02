@@ -1,0 +1,28 @@
+{
+    "name": "ArchDesigner.Editor.Pipeline",
+    "rootNamespace": "ArchDesigner.Editor",
+    "references": [
+        "ArchDesigner.Runtime",
+        "ArchDesigner.Editor",
+        "Unity.Pipeline.Attributes"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "ARCH_HAS_PIPELINE"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.pipeline",
+            "expression": "",
+            "define": "ARCH_HAS_PIPELINE"
+        }
+    ],
+    "noEngineReferences": false
+}
