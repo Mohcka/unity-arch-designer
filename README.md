@@ -15,4 +15,4 @@ Unity **6000.0.85f2**, Built-in Render Pipeline.
 - `Assets/ArchDesigner/`: the tool (Runtime, Editor and its materials) and the example house, copied unchanged from my working project.
 - The `arch ...` commands for the Unity CLI need the `com.unity.pipeline` package (already in the manifest).
 
-Everything in this repo is my own work; it has no third-party assets.
+No third-party asset packs are included.
